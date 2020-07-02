@@ -5,4 +5,4 @@ Institución Educativa Santos Ángeles Custodios.
 
 3. Entidades: Instituciones.
 
-![https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Interesados.PNG
+![](https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Interesados.PNG)
