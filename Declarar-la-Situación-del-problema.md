@@ -1,6 +1,6 @@
 # Situación del problema
 
-Los estudiantes de la institución educativa santos ángeles custodios, de los
+Los estudiantes de la Institución Educativa Santos Ángeles Custodios, de los
 grados de tercero a quinto de primaria; carecen de atención y/o interés por la
 asignatura de tecnología. Esto pudo notarse debido a algunas encuestas que se
 realizaron en el pasado, llegando al resultado de que un 66% de estudiantes que
