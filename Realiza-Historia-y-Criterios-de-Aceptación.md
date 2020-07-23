@@ -7,7 +7,7 @@ R: 1.  Como directivas de la Institución Educativa Santos Ángeles Custodios, q
 <br>
 2. Describir cada uno de los criterios de aceptación para las historias de usuario especificadas en el punto 1.<br>
 R: 1.  Permitir o saber los progresos que obtenga cada estudiante en el  aplicativo.
-2.  Adquirir apoyo  del aplicativo en  el área de tecnología e informática para los grados de quinto a tercero de primaria.
-3. Mostrar el progreso de cada estudiante mediante un inicio de sección.
-4. Reconocer  el puntaje de cada nivel y luego saber si repetirlo o no.
-5. Hacer inicio de sección y que este  la opción de la  instrucciones.
+2.  Adquirir apoyo  del aplicativo en  el área de tecnología e informática para los grados de quinto a tercero de primaria.<br>
+3. Mostrar el progreso de cada estudiante mediante un inicio de sección.<br>
+4. Reconocer  el puntaje de cada nivel y luego saber si repetirlo o no.<br>
+5. Hacer inicio de sección y que este  la opción de la  instrucciones.<br>
