@@ -11,3 +11,5 @@ R: 1.  Permitir o saber los progresos que obtenga cada estudiante en el  aplicat
 3. Mostrar el progreso de cada estudiante mediante un inicio de sección.<br>
 4. Reconocer  el puntaje de cada nivel y luego saber si repetirlo o no.<br>
 5. Hacer inicio de sección y que este  la opción de la  instrucciones.<br>
+
+[https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Historias%20de%20usuario%20y%20criterio%20de%20aceptaci%C3%B3n.pdf](https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Historias%20de%20usuario%20y%20criterio%20de%20aceptaci%C3%B3n.pdf)
