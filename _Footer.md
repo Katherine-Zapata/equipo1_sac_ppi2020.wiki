@@ -1,0 +1,1 @@
+![https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Validaciones%20con%20usuarios%203.jpeg](https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Validaciones%20con%20usuarios%203.jpeg)
