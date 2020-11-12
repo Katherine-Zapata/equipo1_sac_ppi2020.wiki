@@ -1,1 +1,2 @@
-# Construcción de la BD en MySQL
+Construcción de la BD en MSQL
+![https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/MariaCamilaArias/ac545a8c-8689-40c8-a525-4fcde236e151.jfif](https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/MariaCamilaArias/ac545a8c-8689-40c8-a525-4fcde236e151.jfif)# 
