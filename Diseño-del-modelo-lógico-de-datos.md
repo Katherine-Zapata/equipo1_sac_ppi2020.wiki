@@ -1,1 +1,3 @@
-# Modelo lógico de datos![https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Modelo%20logico%20de%20datos.png](https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Modelo%20logico%20de%20datos.png)
+# Modelo lógico de datos
+
+![https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Modelo%20Logico%20de%20Datos.png](https://github.com/Katherine-Zapata/equipo1_sac_ppi2020/blob/master/Modelo%20Logico%20de%20Datos.png)
